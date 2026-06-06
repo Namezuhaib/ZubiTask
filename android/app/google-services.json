@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "571497063450",
+    "project_id": "zubitask",
+    "storage_bucket": "zubitask.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:571497063450:android:96f0187cdfa243e6c71da3",
+        "android_client_info": {
+          "package_name": "com.example.zubitask"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCYETZX2QcrEVM0tN-YccL_umNY3LLf9Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
